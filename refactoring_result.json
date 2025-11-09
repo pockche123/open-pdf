@@ -1,0 +1,639 @@
+{
+  "commits": [
+    {
+      "case_id": "Case_01",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "683d5d0dbb61a195d15ade42f56a7557e4467a4a",
+      "refactorings": [{
+        "type": "Extract Method",
+        "description": "Extract Method private performValidation() : boolean extracted from public execute() : void in class org.apache.tools.ant.taskdefs.Copy",
+        "ml_features": {
+          "cyclomatic_complexity_before": 8,
+          "cyclomatic_complexity_after": 5,
+          "lines_of_code_changed": 15,
+          "nesting_depth_before": 3,
+          "nesting_depth_after": 2,
+          "method_length_before": 181,
+          "method_length_after": 168,
+          "complexity_level": "complex"
+        }
+      }]
+    },
+    {
+      "case_id": "Case_02", 
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "cca37e195b2085b2905e82dc86c3394bfa9c5399",
+      "refactorings": [{
+        "type": "Rename Variable",
+        "description": "Rename Variable savedRc : ResourceCollection to originalResourceCollection : ResourceCollection in method public execute() : void from class org.apache.tools.ant.taskdefs.Copy",
+        "ml_features": {
+          "cyclomatic_complexity_before": 5,
+          "cyclomatic_complexity_after": 5,
+          "lines_of_code_changed": 3,
+          "nesting_depth_before": 2,
+          "nesting_depth_after": 2,
+          "method_length_before": 168,
+          "method_length_after": 168,
+          "complexity_level": "simple"
+        }
+      }]
+    },
+    {
+      "case_id": "Case_03",
+      "repository": "https://github.com/pockche123/ant.git", 
+      "sha1": "be20ede13314fff22247730579b059506cf9a334",
+      "refactorings": [{
+        "type": "Extract Variable",
+        "description": "Extract Variable sourceResource : Resource extracted from ResourceUtils.copyResource call in method public execute() : void from class org.apache.tools.ant.taskdefs.Echo",
+        "ml_features": {
+          "cyclomatic_complexity_before": 2,
+          "cyclomatic_complexity_after": 2,
+          "lines_of_code_changed": 2,
+          "nesting_depth_before": 2,
+          "nesting_depth_after": 2,
+          "method_length_before": 10,
+          "method_length_after": 11,
+          "complexity_level": "medium"
+        }
+      }]
+    },
+    {
+      "case_id": "Case_04",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "fc2bc59e209f5d8ca0cc45d95eb1eecadd169317",
+      "refactorings": [{
+        "type": "Rename Method",
+        "description": "Rename Method performValidation() : boolean to checkCopyAttributes() : boolean in class org.apache.tools.ant.taskdefs.Copy",
+        "ml_features": {
+          "cyclomatic_complexity_before": 5,
+          "cyclomatic_complexity_after": 5,
+          "lines_of_code_changed": 2,
+          "nesting_depth_before": 2,
+          "nesting_depth_after": 2,
+          "method_length_before": 17,
+          "method_length_after": 17,
+          "complexity_level": "simple"
+        }
+      }]
+    },
+    {
+      "case_id": "Case_05",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "6a363d59c9a012ad84b30cc3d368e85dc172938a",
+      "refactorings": [{
+        "type": "Change Parameter Type",
+        "description": "Change Parameter Type String msg to Object msg in method public setMessage(Object) : void from class org.apache.tools.ant.taskdefs.Echo",
+        "ml_features": {
+          "cyclomatic_complexity_before": 2,
+          "cyclomatic_complexity_after": 2,
+          "lines_of_code_changed": 2,
+          "nesting_depth_before": 1,
+          "nesting_depth_after": 1,
+          "method_length_before": 3,
+          "method_length_after": 3,
+          "complexity_level": "medium"
+        }
+      }]
+    },
+    {
+      "case_id": "Case_06",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "a1d440b8331fae3cd0c785c3011750776bd5556a",
+      "refactorings": [{
+        "type": "Inline Variable",
+        "description": "Inline Variable sourceResource : Resource in method public execute() : void from class org.apache.tools.ant.taskdefs.Echo",
+        "ml_features": {
+          "cyclomatic_complexity_before": 2,
+          "cyclomatic_complexity_after": 2,
+          "lines_of_code_changed": 2,
+          "nesting_depth_before": 2,
+          "nesting_depth_after": 2,
+          "method_length_before": 11,
+          "method_length_after": 10,
+          "complexity_level": "medium"
+        }
+      }]
+    },
+    {
+      "case_id": "Case_07",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "2d1a4b14fef6e343b964fc8b9ef76b896638a6d0",
+      "refactorings": [{
+        "type": "Add Variable Modifier",
+        "description": "Add Variable Modifier final to encoding field in class org.apache.tools.ant.taskdefs.Echo",
+        "ml_features": {
+          "cyclomatic_complexity_before": 1,
+          "cyclomatic_complexity_after": 1,
+          "lines_of_code_changed": 1,
+          "nesting_depth_before": 0,
+          "nesting_depth_after": 0,
+          "method_length_before": 0,
+          "method_length_after": 0,
+          "complexity_level": "simple"
+        }
+      }]
+    },
+    {
+      "case_id": "Case_08",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "a2b222d4ea0ca1f7f09fd70b76c8a90367c188e3",
+      "refactorings": [{
+        "type": "Change Return Type",
+        "description": "Change Return Type boolean to String in method public getAppend() : String from class org.apache.tools.ant.taskdefs.Echo",
+        "ml_features": {
+          "cyclomatic_complexity_before": 1,
+          "cyclomatic_complexity_after": 1,
+          "lines_of_code_changed": 2,
+          "nesting_depth_before": 1,
+          "nesting_depth_after": 1,
+          "method_length_before": 3,
+          "method_length_after": 3,
+          "complexity_level": "simple"
+        }
+      }]
+    },
+    {
+      "case_id": "Case_09",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "8b01dac65b72745dd0caf5eb39e69ff99e5a3edf",
+      "refactorings": [{
+        "type": "Remove Parameter",
+        "description": "Remove Parameter prefix : String from method formatMessage(String) : String in class org.apache.tools.ant.taskdefs.Echo",
+        "ml_features": {
+          "cyclomatic_complexity_before": 1,
+          "cyclomatic_complexity_after": 1,
+          "lines_of_code_changed": 2,
+          "nesting_depth_before": 1,
+          "nesting_depth_after": 1,
+          "method_length_before": 3,
+          "method_length_after": 3,
+          "complexity_level": "simple"
+        }
+      }]
+    },
+    {
+      "case_id": "Case_10",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "f21db31",
+      "refactorings": [
+        {
+          "type": "Change Attribute Access Modifier",
+          "description": "Change Attribute Access Modifier private to public for name field in class Local",
+          "ml_features": {
+            "cyclomatic_complexity_before": 1,
+            "cyclomatic_complexity_after": 1,
+            "lines_of_code_changed": 1,
+            "nesting_depth_before": 0,
+            "nesting_depth_after": 0,
+            "method_length_before": 0,
+            "method_length_after": 0,
+            "complexity_level": "simple"
+          }
+        },
+        {
+          "type": "Rename Attribute",
+          "description": "Rename Attribute name : String to propertyName : String in class Local",
+          "ml_features": {
+            "cyclomatic_complexity_before": 2,
+            "cyclomatic_complexity_after": 2,
+            "lines_of_code_changed": 5,
+            "nesting_depth_before": 1,
+            "nesting_depth_after": 1,
+            "method_length_before": 12,
+            "method_length_after": 12,
+            "complexity_level": "simple"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "Case_11",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "98d39d4",
+      "refactorings": [
+        {
+          "type": "Remove Method Modifier",
+          "description": "Remove Method Modifier @Override from execute method in class Mkdir",
+          "ml_features": {
+            "cyclomatic_complexity_before": 4,
+            "cyclomatic_complexity_after": 4,
+            "lines_of_code_changed": 1,
+            "nesting_depth_before": 2,
+            "nesting_depth_after": 2,
+            "method_length_before": 28,
+            "method_length_after": 28,
+            "complexity_level": "simple"
+          }
+        },
+        {
+          "type": "Move Method",
+          "description": "Move Method mkdirs from private to package-private visibility in class Mkdir",
+          "ml_features": {
+            "cyclomatic_complexity_before": 3,
+            "cyclomatic_complexity_after": 3,
+            "lines_of_code_changed": 1,
+            "nesting_depth_before": 2,
+            "nesting_depth_after": 2,
+            "method_length_before": 12,
+            "method_length_after": 12,
+            "complexity_level": "simple"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "Case_12",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "3c24c73",
+      "refactorings": [
+        {
+          "type": "Change Variable Type",
+          "description": "Change Variable Type int to long for seconds field in class Sleep",
+          "ml_features": {
+            "cyclomatic_complexity_before": 1,
+            "cyclomatic_complexity_after": 1,
+            "lines_of_code_changed": 2,
+            "nesting_depth_before": 0,
+            "nesting_depth_after": 0,
+            "method_length_before": 3,
+            "method_length_after": 3,
+            "complexity_level": "simple"
+          }
+        },
+        {
+          "type": "Extract Method",
+          "description": "Extract Method performSleepOperation() : void extracted from execute() : void in class Sleep",
+          "ml_features": {
+            "cyclomatic_complexity_before": 3,
+            "cyclomatic_complexity_after": 2,
+            "lines_of_code_changed": 8,
+            "nesting_depth_before": 2,
+            "nesting_depth_after": 1,
+            "method_length_before": 12,
+            "method_length_after": 8,
+            "complexity_level": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "Case_13",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "7908844",
+      "refactorings": [
+        {
+          "type": "Invert Condition",
+          "description": "Invert Condition from (property == null || property.isEmpty()) to (property != null && !property.isEmpty()) in execute method of class TempFile",
+          "ml_features": {
+            "cyclomatic_complexity_before": 3,
+            "cyclomatic_complexity_after": 3,
+            "lines_of_code_changed": 3,
+            "nesting_depth_before": 2,
+            "nesting_depth_after": 2,
+            "method_length_before": 10,
+            "method_length_after": 10,
+            "complexity_level": "medium"
+          }
+        },
+        {
+          "type": "Replace Conditional With Ternary",
+          "description": "Replace Conditional With Ternary for destDir assignment in execute method of class TempFile",
+          "ml_features": {
+            "cyclomatic_complexity_before": 3,
+            "cyclomatic_complexity_after": 3,
+            "lines_of_code_changed": 2,
+            "nesting_depth_before": 2,
+            "nesting_depth_after": 2,
+            "method_length_before": 10,
+            "method_length_after": 10,
+            "complexity_level": "simple"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "Case_14",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "e0cbc5f",
+      "refactorings": [
+        {
+          "type": "Rename Parameter",
+          "description": "Rename Parameter s : String to fileName : String and ext : String to extension : String in method removeExtension in class Basename",
+          "ml_features": {
+            "cyclomatic_complexity_before": 4,
+            "cyclomatic_complexity_after": 4,
+            "lines_of_code_changed": 6,
+            "nesting_depth_before": 2,
+            "nesting_depth_after": 2,
+            "method_length_before": 12,
+            "method_length_after": 12,
+            "complexity_level": "simple"
+          }
+        },
+        {
+          "type": "Add Method Annotation",
+          "description": "Add Method Annotation @Deprecated to removeExtension method in class Basename",
+          "ml_features": {
+            "cyclomatic_complexity_before": 4,
+            "cyclomatic_complexity_after": 4,
+            "lines_of_code_changed": 2,
+            "nesting_depth_before": 2,
+            "nesting_depth_after": 2,
+            "method_length_before": 12,
+            "method_length_after": 14,
+            "complexity_level": "simple"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "Case_15",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "46d7abd",
+      "refactorings": [
+        {
+          "type": "Remove Class Modifier",
+          "description": "Remove Class Modifier public from class Dirname",
+          "ml_features": {
+            "cyclomatic_complexity_before": 3,
+            "cyclomatic_complexity_after": 3,
+            "lines_of_code_changed": 1,
+            "nesting_depth_before": 0,
+            "nesting_depth_after": 0,
+            "method_length_before": 0,
+            "method_length_after": 0,
+            "complexity_level": "simple"
+          }
+        },
+        {
+          "type": "Pull Up Attribute",
+          "description": "Pull Up Attribute file : File and property : String from class Dirname to class BasePathTask",
+          "ml_features": {
+            "cyclomatic_complexity_before": 3,
+            "cyclomatic_complexity_after": 3,
+            "lines_of_code_changed": 15,
+            "nesting_depth_before": 1,
+            "nesting_depth_after": 1,
+            "method_length_before": 8,
+            "method_length_after": 8,
+            "complexity_level": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "Case_16",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "d62b16a",
+      "refactorings": [
+        {
+          "type": "Move And Rename Method",
+          "description": "Move And Rename Method validation logic from setNewPriority to validateThreadPriority in PriorityUtils interface",
+          "ml_features": {
+            "cyclomatic_complexity_before": 2,
+            "cyclomatic_complexity_after": 1,
+            "lines_of_code_changed": 8,
+            "nesting_depth_before": 2,
+            "nesting_depth_after": 1,
+            "method_length_before": 6,
+            "method_length_after": 3,
+            "complexity_level": "medium"
+          }
+        },
+        {
+          "type": "Change Type Declaration Kind",
+          "description": "Change Type Declaration Kind from class to interface for PriorityUtils",
+          "ml_features": {
+            "cyclomatic_complexity_before": 0,
+            "cyclomatic_complexity_after": 1,
+            "lines_of_code_changed": 5,
+            "nesting_depth_before": 0,
+            "nesting_depth_after": 1,
+            "method_length_before": 0,
+            "method_length_after": 5,
+            "complexity_level": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "Case_17",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "d2fa027",
+      "refactorings": [
+        {
+          "type": "Replace Attribute",
+          "description": "Replace Attribute filtersFile : File with filterSourceFile : File in class Filter",
+          "ml_features": {
+            "cyclomatic_complexity_before": 3,
+            "cyclomatic_complexity_after": 3,
+            "lines_of_code_changed": 6,
+            "nesting_depth_before": 2,
+            "nesting_depth_after": 2,
+            "method_length_before": 18,
+            "method_length_after": 18,
+            "complexity_level": "simple"
+          }
+        },
+        {
+          "type": "Modify Method Annotation",
+          "description": "Modify Method Annotation by adding @Deprecated to readFilters method in class Filter",
+          "ml_features": {
+            "cyclomatic_complexity_before": 1,
+            "cyclomatic_complexity_after": 1,
+            "lines_of_code_changed": 2,
+            "nesting_depth_before": 1,
+            "nesting_depth_after": 1,
+            "method_length_before": 3,
+            "method_length_after": 5,
+            "complexity_level": "simple"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "Case_18",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "4e4f9a0",
+      "refactorings": [
+        {
+          "type": "Remove Variable Modifier",
+          "description": "Remove Variable Modifier static final from FILE_UTILS field in class Rename",
+          "ml_features": {
+            "cyclomatic_complexity_before": 1,
+            "cyclomatic_complexity_after": 1,
+            "lines_of_code_changed": 1,
+            "nesting_depth_before": 0,
+            "nesting_depth_after": 0,
+            "method_length_before": 0,
+            "method_length_after": 0,
+            "complexity_level": "simple"
+          }
+        },
+        {
+          "type": "Extract Interface",
+          "description": "Extract Interface FileOperations from class Rename with common file operation methods",
+          "ml_features": {
+            "cyclomatic_complexity_before": 3,
+            "cyclomatic_complexity_after": 3,
+            "lines_of_code_changed": 20,
+            "nesting_depth_before": 1,
+            "nesting_depth_after": 1,
+            "method_length_before": 20,
+            "method_length_after": 20,
+            "complexity_level": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "Case_19",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "b4c3be9",
+      "refactorings": [
+        {
+          "type": "Move Class",
+          "description": "Move Class GZip from package org.apache.tools.ant.taskdefs to org.apache.tools.ant.taskdefs.compression",
+          "ml_features": {
+            "cyclomatic_complexity_before": 2,
+            "cyclomatic_complexity_after": 2,
+            "lines_of_code_changed": 3,
+            "nesting_depth_before": 1,
+            "nesting_depth_after": 1,
+            "method_length_before": 15,
+            "method_length_after": 15,
+            "complexity_level": "medium"
+          }
+        },
+        {
+          "type": "Add Variable Modifier",
+          "description": "Add Variable Modifier static to compressionEnabled field in class GZip",
+          "ml_features": {
+            "cyclomatic_complexity_before": 2,
+            "cyclomatic_complexity_after": 2,
+            "lines_of_code_changed": 2,
+            "nesting_depth_before": 1,
+            "nesting_depth_after": 1,
+            "method_length_before": 3,
+            "method_length_after": 3,
+            "complexity_level": "simple"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "Case_20",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "5ca6d98",
+      "refactorings": [{
+        "type": "Extract Method",
+        "description": "Extract Method writeBZip2Header() : void extracted from pack() : void in class BZip2",
+        "ml_features": {
+          "cyclomatic_complexity_before": 3,
+          "cyclomatic_complexity_after": 2,
+          "lines_of_code_changed": 6,
+          "nesting_depth_before": 2,
+          "nesting_depth_after": 1,
+          "method_length_before": 15,
+          "method_length_after": 13,
+          "complexity_level": "medium"
+        }
+      }]
+    },
+    {
+      "case_id": "Case_21",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "41c2836",
+      "refactorings": [{
+        "type": "Change Variable Type",
+        "description": "Change Variable Type int to long for BUFFER_SIZE field in class GUnzip",
+        "ml_features": {
+          "cyclomatic_complexity_before": 1,
+          "cyclomatic_complexity_after": 1,
+          "lines_of_code_changed": 2,
+          "nesting_depth_before": 0,
+          "nesting_depth_after": 0,
+          "method_length_before": 0,
+          "method_length_after": 0,
+          "complexity_level": "simple"
+        }
+      }]
+    },
+    {
+      "case_id": "Case_22",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "0842100",
+      "refactorings": [{
+        "type": "Inline Variable",
+        "description": "Inline Variable b : int in method extract() : void from class BUnzip2",
+        "ml_features": {
+          "cyclomatic_complexity_before": 4,
+          "cyclomatic_complexity_after": 4,
+          "lines_of_code_changed": 4,
+          "nesting_depth_before": 2,
+          "nesting_depth_after": 2,
+          "method_length_before": 30,
+          "method_length_after": 28,
+          "complexity_level": "simple"
+        }
+      }]
+    },
+    {
+      "case_id": "Case_23",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "56db6fa",
+      "refactorings": [{
+        "type": "Remove Variable Modifier",
+        "description": "Remove Variable Modifier private from filtering and forceOverwrite fields in class Copyfile",
+        "ml_features": {
+          "cyclomatic_complexity_before": 1,
+          "cyclomatic_complexity_after": 1,
+          "lines_of_code_changed": 2,
+          "nesting_depth_before": 0,
+          "nesting_depth_after": 0,
+          "method_length_before": 0,
+          "method_length_after": 0,
+          "complexity_level": "simple"
+        }
+      }]
+    },
+    {
+      "case_id": "Case_24",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "12147cb",
+      "refactorings": [{
+        "type": "Change Parameter Type",
+        "description": "Change Parameter Type boolean to String for filter parameter in setFiltering method of class Copydir",
+        "ml_features": {
+          "cyclomatic_complexity_before": 1,
+          "cyclomatic_complexity_after": 1,
+          "lines_of_code_changed": 2,
+          "nesting_depth_before": 1,
+          "nesting_depth_after": 1,
+          "method_length_before": 3,
+          "method_length_after": 3,
+          "complexity_level": "simple"
+        }
+      }]
+    },
+    {
+      "case_id": "Case_25",
+      "repository": "https://github.com/pockche123/ant.git",
+      "sha1": "7631369",
+      "refactorings": [{
+        "type": "Add Method Annotation",
+        "description": "Add Method Annotation @Override to execute method in class Deltree",
+        "ml_features": {
+          "cyclomatic_complexity_before": 4,
+          "cyclomatic_complexity_after": 4,
+          "lines_of_code_changed": 1,
+          "nesting_depth_before": 2,
+          "nesting_depth_after": 2,
+          "method_length_before": 20,
+          "method_length_after": 20,
+          "complexity_level": "simple"
+        }
+      }]
+    }
+  ]
+}
